@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#23d5ab"/></linearGradient></defs>
+  <rect width="100%" height="100%" fill="#071026"/>
+  <g font-family="Inter, Arial" font-size="120" fill="url(#g)" text-anchor="middle">
+    <text x="50%" y="46%">DEV</text>
+    <text x="50%" y="62%">WELL</text>
+  </g>
+</svg>
